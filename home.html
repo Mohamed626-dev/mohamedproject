@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Interactive Photo Gallery</h1>
+
+<div id="image">
+    Hover over an image below to display here.
+</div>
+
+<div class="gallery">
+    <img src="Red Image.webp" 
+         alt="Red Image" 
+         onmouseover="upDate(this)" 
+         onmouseout="undo()">
+    <img src="Green Image.jfif" 
+         alt="Green Image" 
+         onmouseover="upDate(this)" 
+         onmouseout="undo()">
+    <img src="Blue Image.jfif" 
+         alt="Blue Image" 
+         onmouseover="upDate(this)" 
+         onmouseout="undo()">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
